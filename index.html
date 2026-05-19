@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datentraegerverwalter</title>
+  <meta name="description" content="Oeffentliche Downloadseite fuer die Windows-App Datentraegerverwalter.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Datentraegerverwalter Startseite">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span>Datentraegerverwalter</span>
+    </a>
+    <nav class="nav" aria-label="Seitennavigation">
+      <a href="#download">Download</a>
+      <a href="#sicherheit">Sicherheit</a>
+      <a href="#start">Start</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Speicherplatz pruefen, bevor du etwas loeschst.</h1>
+        <p>
+          Eine Windows-App fuer lokale Laufwerksanalyse, grosse Dateien,
+          Empfehlungen, Duplikate, Autostart und Systemuebersicht.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="download/Datentraegerverwalter-win-x64.zip">Windows-App herunterladen</a>
+          <a class="button secondary" href="#start">Startanleitung ansehen</a>
+        </div>
+      </div>
+      <div class="preview" aria-label="Funktionsuebersicht">
+        <div class="window">
+          <div class="window-bar">
+            <span></span>
+            <strong>Datentraegerverwalter</strong>
+          </div>
+          <div class="app-layout">
+            <aside>
+              <b>Dashboard</b>
+              <span>Speicheranalyse</span>
+              <span>Empfehlungen</span>
+              <span>Duplikate</span>
+              <span>CPU / RAM</span>
+            </aside>
+            <div class="content">
+              <div class="metric-row">
+                <div><strong>218 GB</strong><span>belegt</span></div>
+                <div><strong>42 GB</strong><span>potenziell</span></div>
+                <div><strong>13</strong><span>Hinweise</span></div>
+              </div>
+              <div class="bar-chart" aria-hidden="true">
+                <i style="height: 68%"></i>
+                <i style="height: 44%"></i>
+                <i style="height: 80%"></i>
+                <i style="height: 28%"></i>
+                <i style="height: 54%"></i>
+              </div>
+              <div class="table">
+                <div><span>Downloads</span><b>Pruefen</b></div>
+                <div><span>Temp-Dateien</span><b>Sicher</b></div>
+                <div><span>Doppelte Dateien</span><b>Dry-Run</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="band">
+      <div class="section-copy">
+        <h2>Oeffentlicher Zugriff</h2>
+        <p>
+          Diese Seite ist die public deployed Version des Projekts. Die App selbst
+          laeuft lokal auf Windows, weil sie echte Laufwerke, Prozesse und
+          Systemdaten analysiert.
+        </p>
+      </div>
+      <div class="download-card">
+        <h3>Windows-Download</h3>
+        <p>ZIP herunterladen, entpacken und die App auf dem eigenen Rechner starten.</p>
+        <a class="button primary" href="download/Datentraegerverwalter-win-x64.zip">ZIP-Datei laden</a>
+        <small>Falls Windows nach .NET fragt: Microsoft .NET 8 Desktop Runtime installieren.</small>
+      </div>
+    </section>
+
+    <section id="sicherheit" class="split">
+      <div>
+        <h2>Warum keine reine Browser-App?</h2>
+        <p>
+          Ein Browser darf aus Sicherheitsgruenden nicht einfach deine komplette
+          Festplatte scannen, Dienste analysieren oder Prozesse auswerten. Genau
+          dafuer ist diese App gebaut. Deshalb bleibt der eigentliche Scan lokal.
+        </p>
+      </div>
+      <ul class="checklist">
+        <li>Dry-Run vor Dateiaktionen</li>
+        <li>Keine heimlichen Loeschungen</li>
+        <li>Quarantaene statt direktem Entfernen, soweit moeglich</li>
+        <li>Konservative Bewertung von Diensten und Autostart</li>
+      </ul>
+    </section>
+
+    <section id="start" class="band start">
+      <div class="section-copy">
+        <h2>Start auf Windows</h2>
+        <p>Nach dem Entpacken im Downloadordner diese Datei starten:</p>
+        <code>Datentraegerverwalter.exe</code>
+      </div>
+      <ol class="steps">
+        <li>ZIP-Datei herunterladen.</li>
+        <li>ZIP-Datei mit Rechtsklick entpacken.</li>
+        <li><code>Datentraegerverwalter.exe</code> doppelklicken.</li>
+        <li>In der App ein Laufwerk auswaehlen und <strong>Scan starten</strong>.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <span>Datentraegerverwalter</span>
+    <span>Windows-Desktop-App mit oeffentlicher Projektseite</span>
+  </footer>
+</body>
+</html>
